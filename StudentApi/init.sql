@@ -1,0 +1,5 @@
+﻿--CREATE TABLE IF NOT EXISTS Students (
+--    StudentId SERIAL PRIMARY KEY,
+--    StudentName VARCHAR(100) NOT NULL,
+--    Class VARCHAR(50) NOT NULL
+--);
