@@ -1,0 +1,27 @@
+# Ignore build outputs
+bin/
+obj/
+out/
+
+# Ignore user-specific files
+*.user
+*.suo
+*.swp
+*.tmp
+*.log
+
+# Ignore IDE settings
+.vscode/
+.idea/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore Docker files
+docker-compose.override.yml
+.dockerignore
+
+# Keep migration scripts
+!setup-migration.ps1
+!Migration/Scripts/*.ps1
